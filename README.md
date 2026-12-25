@@ -21,7 +21,7 @@
 
 - **分布式推理算法验证**
   - 针对边缘设备大模型推理优化，vLLM、达芬奇架构算子调试
-  - [Code & Docs](这里填你的仓库链接)
+  - [Code & Docs](https://github.com/3031768686/10th-huawei-ict-competition)
 
 - **多源传感融合定位**
   - 多传感器数据融合、时序约束、滤波算法
